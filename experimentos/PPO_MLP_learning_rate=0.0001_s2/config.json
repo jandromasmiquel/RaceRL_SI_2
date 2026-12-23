@@ -1,0 +1,17 @@
+{
+  "hp": {
+    "metodo": "PPO",
+    "rayos": 5,
+    "pasos": 200000,
+    "episodios_prueba": 30,
+    "azar": 0.05,
+    "learning_rate": 0.0001,
+    "n_steps": 2048,
+    "batch_size": 64,
+    "n_epochs": 10,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01
+  },
+  "minutos": 5.092410258452097
+}

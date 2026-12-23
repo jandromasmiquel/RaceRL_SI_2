@@ -1,0 +1,5 @@
+
+============================================================
+[*] INICIANDO ENTRENAMIENTO (MUSHROOM): REINFORCE (con línea base)
+[*] Parámetros de entrenamiento: {'n_steps': 200000, 'n_episodes_per_fit': 5, 'quiet': True}
+[*] Entrenamiento finalizado y modelo guardado en experimentos\REINFORCE_MLP_s2\modelo.msh

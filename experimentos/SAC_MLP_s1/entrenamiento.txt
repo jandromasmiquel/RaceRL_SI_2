@@ -1,0 +1,5 @@
+
+============================================================
+[*] INICIANDO ENTRENAMIENTO (SB3): SAC
+[*] Parámetros de entrenamiento: {'total_timesteps': 200000}
+[*] Entrenamiento finalizado y modelo guardado en experimentos\SAC_MLP_s1\modelo.zip

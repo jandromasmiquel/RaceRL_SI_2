@@ -93,7 +93,7 @@ HIPERPARAMETROS = {
 HIPERPARAMETROS["PPO (continuo)"] = dict(HIPERPARAMETROS["PPO"])   # solo cambian las acciones
 
 # ==========================================
-# RECOMPENSA (la misma que en la práctica 1, pero escalada)
+# RECOMPENSA
 # ==========================================
 # Las redes aprenden peor con objetivos grandes: con 0.1, la meta vale +10 y chocar -3.
 # Multiplicar todo por la misma constante no cambia cuál es la mejor forma de conducir.

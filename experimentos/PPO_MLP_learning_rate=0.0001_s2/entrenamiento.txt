@@ -1,0 +1,5 @@
+
+============================================================
+[*] INICIANDO ENTRENAMIENTO (SB3): PPO
+[*] Parámetros de entrenamiento: {'total_timesteps': 200000}
+[*] Entrenamiento finalizado y modelo guardado en experimentos\PPO_MLP_learning_rate=0.0001_s2\modelo.zip

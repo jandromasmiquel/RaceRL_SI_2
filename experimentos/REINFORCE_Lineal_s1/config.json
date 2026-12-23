@@ -1,0 +1,13 @@
+{
+  "hp": {
+    "metodo": "REINFORCE (con l\u00ednea base)",
+    "rayos": 5,
+    "pasos": 200000,
+    "episodios_prueba": 30,
+    "azar": 0.05,
+    "lr_politica": 0.003,
+    "lr_base": 0.001,
+    "episodios_por_actualizacion": 5
+  },
+  "minutos": 1.4299880107243856
+}

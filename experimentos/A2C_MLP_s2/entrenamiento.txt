@@ -1,0 +1,5 @@
+
+============================================================
+[*] INICIANDO ENTRENAMIENTO (SB3): A2C
+[*] Parámetros de entrenamiento: {'total_timesteps': 200000}
+[*] Entrenamiento finalizado y modelo guardado en experimentos\A2C_MLP_s2\modelo.zip

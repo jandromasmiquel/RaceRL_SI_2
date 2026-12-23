@@ -1,0 +1,5 @@
+
+============================================================
+[*] INICIANDO ENTRENAMIENTO (MUSHROOM): REINFORCE (con línea base)
+[*] Parámetros de entrenamiento: {'n_steps': 200000, 'n_episodes_per_fit': 5, 'quiet': True}
+[*] Entrenamiento finalizado y modelo guardado en experimentos\REINFORCE_Lineal_s1\modelo.msh

@@ -1,0 +1,20 @@
+{
+  "hp": {
+    "metodo": "DQN",
+    "rayos": 5,
+    "pasos": 200000,
+    "episodios_prueba": 30,
+    "azar": 0.05,
+    "learning_rate": 0.001,
+    "buffer_size": 100000,
+    "learning_starts": 5000,
+    "batch_size": 64,
+    "train_freq": 4,
+    "gradient_steps": 1,
+    "target_update_interval": 1000,
+    "exploration_initial_eps": 1.0,
+    "exploration_final_eps": 0.05,
+    "exploration_fraction": 0.3
+  },
+  "minutos": 4.574095948537191
+}

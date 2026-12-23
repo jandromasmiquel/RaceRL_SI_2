@@ -1,0 +1,5 @@
+
+============================================================
+[*] INICIANDO ENTRENAMIENTO (SB3): DQN
+[*] Parámetros de entrenamiento: {'total_timesteps': 200000, 'callback': <alumno.GuardarMejorCallback object at 0x000001EB7184B9D0>}
+[*] Entrenamiento finalizado y modelo guardado en experimentos\DQN_MLP_rayos=7_s0\modelo.zip
